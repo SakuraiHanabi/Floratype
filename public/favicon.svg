@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" shape-rendering="crispEdges">
+  <!-- Warm linen outer rounded tile -->
+  <rect width="20" height="20" rx="3.2" fill="#F2ECE0" />
+
+  <!-- Crisp white perforated stamp silhouette -->
+  <path
+    fill="#FCF9F2"
+    d="M3 2h14v16H3zM2 3h16v14H2z"
+  />
+  <!-- Stamp perforations along edges -->
+  <path
+    fill="#F2ECE0"
+    d="M4 2h1v1H4zM7 2h1v1H7zM10 2h1v1h-1zM13 2h1v1h-1zM15 2h1v1h-1zM4 17h1v1H4zM7 17h1v1H7zM10 17h1v1h-1zM13 17h1v1h-1zM15 17h1v1h-1zM2 4h1v1H2zM2 7h1v1H2zM2 10h1v1H2zM2 13h1v1H2zM2 15h1v1H2zM17 4h1v1h-1zM17 7h1v1h-1zM17 10h1v1h-1zM17 13h1v1h-1zM17 15h1v1h-1z"
+  />
+
+  <!-- Inner warm cream paper frame -->
+  <rect x="4" y="4" width="12" height="12" fill="#EDE5D4" />
+
+  <!-- Subtle corner texture dots -->
+  <path fill="#DDD3BE" d="M13 5h1v1h-1zM14 6h1v1h-1zM5 13h1v1H5zM6 14h1v1H6z" />
+
+  <!-- Olive-green stems & leaves -->
+  <path fill="#516041" d="M9 10h1v6H9zM7 13h1v2H7zM10 11h2v1h-2zM12 12h1v1h-1z" />
+  <path fill="#6E7F5C" d="M8 10h1v5H8zM9 12h1v4H9zM6 12h2v1H6zM10 12h1v1h-1zM11 11h1v1h-1z" />
+
+  <!-- Drooping poppy bud on the right -->
+  <path fill="#C8362B" d="M12 13h2v2h-2z" />
+  <path fill="#962018" d="M13 14h1v1h-1z" />
+
+  <!-- Crimson poppy petals (base) -->
+  <path
+    fill="#C8362B"
+    d="M6 4h4v1H6zM5 5h7v1H5zM4 6h9v3H4zM5 9h7v1H5zM7 10h3v1H7z"
+  />
+
+  <!-- Warm petal highlight -->
+  <path fill="#E3624E" d="M6 4h2v1H6zM5 5h2v1H5zM10 5h2v1h-2z" />
+
+  <!-- Deep petal creases & lower cup shadow -->
+  <path fill="#962018" d="M4 7h2v2H4zM5 9h5v1H5zM11 8h2v1h-2zM7 10h2v1H7z" />
+
+  <!-- Dark seed pod eye -->
+  <path fill="#2A1A18" d="M7 7h3v2H7zM8 6h1v1H8z" />
+  <path fill="#6A4842" d="M8 7h1v1H8z" />
+</svg>

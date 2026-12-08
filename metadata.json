@@ -1,0 +1,6 @@
+{
+  "name": "Letterbloom",
+  "description": "Type, and poppies grow from your letters. Space cuts the stems, backspace withers them.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
