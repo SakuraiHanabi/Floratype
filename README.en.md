@@ -8,6 +8,10 @@
   <img src="./assets/floratype-preview.gif" alt="Floratype preview" width="480" />
 </p>
 
+<p align="center">
+  🌸 <a href="https://sakuraihanabi.github.io/Floratype/">Try Floratype Live</a>
+</p>
+
 **Floratype** is an interactive typography and generative pixel-art garden built for the web. As you type, letters sprout connected stems, leaves, and swaying poppies. Prune stems with spaces, summon butterflies with a click, plant new blooms anywhere, or switch to Poster mode to compose and export looping 1080 × 1080 artworks.
 
 ---

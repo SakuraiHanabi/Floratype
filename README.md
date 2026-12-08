@@ -8,6 +8,10 @@
   <img src="./assets/floratype-preview.gif" alt="字母花田 Floratype 预览" width="480" />
 </p>
 
+<p align="center">
+  🌸 <a href="https://sakuraihanabi.github.io/Floratype/">点击这里在线体验 Floratype（字母花田）</a>
+</p>
+
 **Floratype（字母花田）** 是一个将英文排版与像素植物生长动画结合的交互式创意网页。你可以像打字一样实时培育一片花田——文字化作枝蔓与花苞，空格剪出散落的花枝，点击放飞蝴蝶，双击随时种下一朵新花；也可以切换至海报模式，定制并导出 1080 × 1080 循环动效海报。
 
 ---
